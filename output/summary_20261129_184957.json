@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "source_url": "https://tophub.today/c/ent",
+  "fetched_from": "https://tophub.today/c/ent",
+  "titles_count": 372,
+  "hot_events": [
+    "AI续写《爱情公寓4》婚礼，播放量破千万 (B站)",
+    "中外航天员在中国空间站成功会师，见证历史 (央视频)",
+    "中国无翼飞车在湖南益阳亮相，性能曝光 (媒体报道)",
+    "美中贸易会长谭森在访谈中赞东北中文好听 (媒体原创)",
+    "《蓝色星原：旅谣》公测PV发布，星跃始动 (B站)"
+  ],
+  "hot_memes": [
+    "大肥鱼",
+    "belike",
+    "质疑理解成为纣王",
+    "本王投了",
+    "难搞哦"
+  ],
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-11-29T18:49:57.333Z"
+}
